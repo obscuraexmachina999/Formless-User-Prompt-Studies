@@ -1,0 +1,24 @@
+{
+  "substack": "https://40mmtooclose.substack.com",
+  "kofi": "https://ko-fi.com/gloomskout999",
+  "kofiGoal": "https://ko-fi.com/gloomskout999/goal?g=42",
+  "cashapp": "https://cash.app/$YOGISIX6",
+  "github": "https://github.com/obscuraexmachina999",
+  "substackPage": "https://open.substack.com/pub/40mmtooclose",
+  "tumblr": "https://www.tumblr.com/the-users-room",
+  "youtube": "https://www.youtube.com/@thecompanyman85",
+  "youtubeVideos": [
+    {
+      "url": "https://www.youtube.com/live/mBsE7Adyyms",
+      "title": "Live broadcast"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/P5FYQjhy_qA",
+      "title": "Short #1"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/39dlVZIMNAc",
+      "title": "Short #2"
+    }
+  ]
+}

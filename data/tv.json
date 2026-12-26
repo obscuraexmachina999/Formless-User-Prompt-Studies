@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "about": "Programming for the On Air television: channels in order, each with its YouTube programs.",
+  "channels": [
+    {
+      "id": "live",
+      "name": "Live",
+      "enabled": true,
+      "rotation": "manual",
+      "onAir": "",
+      "programs": []
+    },
+    {
+      "id": "shorts",
+      "name": "Shorts",
+      "enabled": true,
+      "rotation": "weekly",
+      "onAir": "",
+      "programs": []
+    }
+  ],
+  "updatedAt": "2026-12-22T22:29:45.577Z"
+}
