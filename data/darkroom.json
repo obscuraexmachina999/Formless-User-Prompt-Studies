@@ -202,12 +202,23 @@
       "id": "47934faa-1472-458d-91ed-ddd92e2f0aac",
       "category": "gallery",
       "collaborator": "",
-      "title": "Synthetic test note A",
+      "title": "Synthetic test note A (renamed in another tab)",
       "body": "# Synthetic test note A\n\nPlaceholder text for the controlled Darkroom publishing test. Not real content.",
       "date": "",
       "source": "",
       "series": "",
       "image": ""
+    },
+    {
+      "id": "3ea4db69-4575-4adf-bf63-569b12f41485",
+      "category": "studies",
+      "collaborator": "",
+      "title": "synthetic-test-photo-3",
+      "body": "",
+      "date": "",
+      "source": "",
+      "series": "",
+      "image": "assets/darkroom/fd427e78-88b4-4fcf-a7cc-5684ef64aa67.jpg"
     }
   ]
 }
