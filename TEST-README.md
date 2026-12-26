@@ -12,3 +12,5 @@ photographs from the Darkroom before turning photo publishing on in the real sit
   places or private material.
 - The test commits land on this branch (`data/darkroom.json`, `assets/darkroom/*.jpg`). This repository's `main` branch is not touched.
 - Results: `TEST-RESULTS.md`, written after the run.
+
+<!-- synthetic concurrent change made during the review -->
