@@ -175,6 +175,39 @@
       "source": "",
       "series": "",
       "image": ""
+    },
+    {
+      "id": "f64edec1-ef9b-400d-8707-5543159aa180",
+      "category": "gallery",
+      "collaborator": "",
+      "title": "synthetic-test-photo-1",
+      "body": "",
+      "date": "",
+      "source": "",
+      "series": "",
+      "image": "assets/darkroom/11a0fe89-ef95-47f5-a5d7-d6f476302c94.jpg"
+    },
+    {
+      "id": "bc373b2a-97c0-4f03-8ac5-58a5ef3aea97",
+      "category": "gallery",
+      "collaborator": "",
+      "title": "synthetic-test-photo-2",
+      "body": "",
+      "date": "",
+      "source": "",
+      "series": "",
+      "image": "assets/darkroom/5def03de-c34e-4294-b2ca-304a7ec01075.jpg"
+    },
+    {
+      "id": "47934faa-1472-458d-91ed-ddd92e2f0aac",
+      "category": "gallery",
+      "collaborator": "",
+      "title": "Synthetic test note A",
+      "body": "# Synthetic test note A\n\nPlaceholder text for the controlled Darkroom publishing test. Not real content.",
+      "date": "",
+      "source": "",
+      "series": "",
+      "image": ""
     }
   ]
 }
